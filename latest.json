@@ -1,0 +1,7 @@
+{
+  "version": "1.1.0",
+  "notes": "StoryCut 1.1.0 — updates now happen inside the app (Updates button), a StoryCut shortcut is created on the Desktop at first launch, and the app window opens maximized on screen.",
+  "url": "https://raw.githubusercontent.com/salmankhanllc/storycut-updates/main/storycut-app-1.1.0.zip",
+  "sha256": "da790e4bfd4a4c61492ebf738fa3d98432b7ffb12a5d6985284308cdb29bcb45",
+  "sizeBytes": 50322
+}
